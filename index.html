@@ -1060,7 +1060,21 @@ function applyLang(lang){
   CUR = (I18N[lang])?lang:'en';
   document.documentElement.lang = CUR;
   const d = I18N[CUR];
-  document.querySelectorAll('[data-i18n]').forEach(el=>{ const k=el.getAttribute('data-i18n'); if(d[k]!==undefined) el.textContent=d[k]; });
+  if(d.title) document.title = d.title;
+  if(d['meta.desc']){ const m=document.querySelector('meta[name="description"]'); if(m) m.setAttribute('content',d['meta.desc']); }
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k=el.getAttribute('data-i18n');
+    if(d[k]===undefined) return;
+    if(el.querySelector('[data-i18n]')){
+      /* el elemento contiene hijos traducibles (p. ej. chips "to confirm"):
+         actualiza solo su primer nodo de texto para no borrarlos */
+      let n=el.firstChild;
+      while(n && n.nodeType!==3) n=n.nextSibling;
+      if(n) n.nodeValue=d[k]; else el.textContent=d[k];
+    } else {
+      el.textContent=d[k];
+    }
+  });
   document.querySelectorAll('[data-i18n-html]').forEach(el=>{ const k=el.getAttribute('data-i18n-html'); if(d[k]!==undefined) el.innerHTML=d[k]; });
   document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===CUR));
   document.querySelectorAll('.marquee-track span').forEach(s=>{ s.innerHTML = d['marquee.items'].map(x=>x+' <i>✦</i> ').join('')+'&nbsp;'; });
