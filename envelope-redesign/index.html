@@ -69,6 +69,7 @@ h1 em,h2 em,h3 em{font-style:normal;font-weight:700}
 h2{font-size:clamp(1.9rem,3.4vw,2.7rem)}
 h3{font-weight:600}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--olive)}
+.eyebrow::before{content:"✿";color:var(--rust);letter-spacing:0}
 .lead{color:var(--muted);font-size:1.04rem}
 
 /* nav */
@@ -152,6 +153,7 @@ section{padding:90px 0}
 .cat-card h3{font-size:1.25rem;font-weight:600}
 .cat-card p{color:var(--muted);font-size:.92rem;flex:1}
 .cat-link{font-weight:700;font-size:.92rem;color:var(--olive);display:inline-flex;align-items:center;gap:7px}
+.cat-link::after{content:"→";color:var(--rust)}
 .cat-note{text-align:center;color:var(--muted);font-size:.88rem;margin-top:30px;font-weight:600}
 
 /* factory can do */
@@ -198,6 +200,7 @@ section{padding:90px 0}
 .sus-list{list-style:none;margin-top:24px}
 .sus-list li{display:flex;gap:14px;padding:13px 0;border-top:1px solid var(--line);align-items:flex-start}
 .sus-list li:last-child{border-bottom:1px solid var(--line)}
+.sus-list .leaf{color:var(--rust);font-size:18px;line-height:1.4}
 .sus-list b{font-weight:700}
 .sus-list span{color:var(--muted)}
 
@@ -231,10 +234,12 @@ details p{color:var(--muted);padding-bottom:22px}
 .contact{background:var(--bg2);border-top:1px solid var(--line)}
 .contact-card{background:#fff;border:1px solid var(--line);box-shadow:0 24px 60px rgba(38,36,35,.1);display:grid;grid-template-columns:1fr 1.2fr;overflow:hidden}
 .contact-side{background:var(--olive);color:#F3ECDB;padding:48px 42px;display:flex;flex-direction:column;gap:24px;position:relative;overflow:hidden}
+.contact-side::after{content:"✿ ✿ ✿";position:absolute;bottom:20px;right:24px;font-size:2rem;color:rgba(255,255,255,.14);letter-spacing:.4em}
 .contact-side h3{color:#fff;font-size:1.5rem;font-weight:300}
 .contact-side h3 em{font-weight:700}
 .contact-side p{color:#DFE6CD}
 .cs-item{display:flex;gap:13px;align-items:flex-start;font-size:.95rem}
+.cs-item .ic{width:36px;height:36px;flex:none;background:rgba(255,255,255,.14);display:grid;place-items:center}
 .cs-item b{display:block;color:#fff}
 .cs-item span{color:#DFE6CD}
 .form{padding:48px 42px}
@@ -316,7 +321,7 @@ footer a:hover{color:var(--ochre)}
   <div class="wrap nav">
     <a class="brand" href="#top">
       <span class="seal">GHM</span>
-      <span class="brand-name">Studio GHM<small data-i18n="brand.sub">Custom Knit Apparel · Peru · Spain</small></span>
+      <span class="brand-name">Studio GHM<small data-i18n="brand.sub">Custom Knit Apparel · Peru ↔ Spain</small></span>
     </a>
     <div class="nav-right">
       <nav class="nav-links">
@@ -535,7 +540,7 @@ footer a:hover{color:var(--ochre)}
         <div class="sw-step"><span class="n">3</span><b data-i18n="sw.s3t">Swatches ship to you</b><p data-i18n="sw.s3p">Swatches are dispatched with shipping charges on your account.</p></div>
       </div>
       <div class="sw-cta">
-        <a class="btn btn-line" href="#contact" data-i18n="hero.cta2">Request fabric swatches</a>
+        <a class="btn btn-line" href="#contact" data-i18n="hero.cta2">Request fabric swatches →</a>
       </div>
     </div>
   </section>
@@ -569,10 +574,10 @@ footer a:hover{color:var(--ochre)}
         <h2 data-i18n-html="sus.title">European service, <em>Peruvian manufacturing.</em></h2>
         <p data-i18n="sus.lead">Our studio and EU logistics base are in Spain; manufacturing runs in Peru with direct relationships to workshops and mills. Every order carries its documentation from yarn to door.</p>
         <ul class="sus-list">
-          <li><div><b data-i18n="sus.1t">Direct trade</b><br><span data-i18n="sus.1p">Fair terms and steady volumes for [XX] partner workshops in Peru.</span></div></li>
-          <li><div><b data-i18n="sus.2t">Natural fibres</b><br><span data-i18n="sus.2p">Peruvian cottons and natural yarns, no synthetic blends unless you ask for them.</span></div></li>
-          <li><div><b data-i18n="sus.3t">Reduced-duty access</b><br><span data-i18n="sus.3p">Goods may qualify for preferential EU duty under the Peru–EU trade agreement, subject to rules of origin and documentation.</span></div></li>
-          <li><div><b data-i18n="sus.4t">Plastic-free shipping</b><br><span data-i18n="sus.4p">[to confirm], our standard packaging target, pending logistics sign-off.</span></div></li>
+          <li><span class="leaf">✿</span><div><b data-i18n="sus.1t">Direct trade</b><br><span data-i18n="sus.1p">Fair terms and steady volumes for [XX] partner workshops in Peru.</span></div></li>
+          <li><span class="leaf">✿</span><div><b data-i18n="sus.2t">Natural fibres</b><br><span data-i18n="sus.2p">Peruvian cottons and natural yarns, no synthetic blends unless you ask for them.</span></div></li>
+          <li><span class="leaf">✿</span><div><b data-i18n="sus.3t">Reduced-duty access</b><br><span data-i18n="sus.3p">Goods may qualify for preferential EU duty under the Peru–EU trade agreement, subject to rules of origin and documentation.</span></div></li>
+          <li><span class="leaf">✿</span><div><b data-i18n="sus.4t">Plastic-free shipping</b><br><span data-i18n="sus.4p">[to confirm], our standard packaging target, pending logistics sign-off.</span></div></li>
         </ul>
       </div>
     </div>
@@ -641,7 +646,7 @@ footer a:hover{color:var(--ochre)}
         <details><summary data-i18n="faq.q3">How long does production and delivery take?</summary><p data-i18n="faq.a3">Production in Peru: 45–65 days. Delivery from Peru to your door: 25–35 days. Estimated combined: 70–100 days, excluding development and quotation. Timing varies by product, volume, destination, shipping method and customs conditions.</p></details>
         <details><summary data-i18n="faq.q4">Are fabric swatches free?</summary><p data-i18n="faq.a4">Complimentary fabric swatches for qualified business inquiries, shipping charges apply and are covered by the customer. Studio GHM reviews each request and selects the appropriate fabrics. Custom-developed samples are quoted separately.</p></details>
         <details><summary data-i18n="faq.q5">Do products qualify for reduced EU duty?</summary><p data-i18n="faq.a5">Goods originating in Peru may qualify for preferential EU duty under the Peru–EU trade agreement, subject to applicable rules of origin and documentation. We provide the origin documentation; your customs agent confirms the final duty rate for your product code.</p></details>
-        <details><summary data-i18n="faq.q6">Can you make custom or private-label products?</summary><p data-i18n="faq.a6">Yes, that's what we do. Your design, your fabric, your specifications. Development > prototyping > production, with samples and production kept strictly confidential.</p></details>
+        <details><summary data-i18n="faq.q6">Can you make custom or private-label products?</summary><p data-i18n="faq.a6">Yes, that's what we do. Your design, your fabric, your specifications. Development → prototyping → production, with samples and production kept strictly confidential.</p></details>
         <details><summary data-i18n="faq.q7">Which certifications do you hold?</summary><p data-i18n="faq.a7">Certification cards are published in the Social Compliance &amp; Traceable Fibers section as soon as documentation is confirmed. We do not claim certification coverage that has not been documented.</p></details>
       </div>
     </div>
@@ -654,10 +659,10 @@ footer a:hover{color:var(--ochre)}
         <div class="contact-side">
           <h3 data-i18n-html="ct.title">Let's make <em>your design.</em></h3>
           <p data-i18n="ct.lead">Send your specs or just an idea, we'll reply within 24–48 hours with yarns, fabrics, weights, prices and lead times. No commitment, 100% confidential.</p>
-          <div class="cs-item"><div><b data-i18n="ct.email">Email</b><span>hello@studioghm.com</span></div></div>
-          <div class="cs-item"><div><b data-i18n="ct.ig">Instagram</b><span>@studioghm</span></div></div>
-          <div class="cs-item"><div><b data-i18n="ct.es">Spain</b><span data-i18n="ct.es2">Studio &amp; EU logistics</span></div></div>
-          <div class="cs-item"><div><b data-i18n="ct.pe">Peru</b><span data-i18n="ct.pe2">Sourcing &amp; manufacturing</span></div></div>
+          <div class="cs-item"><span class="ic">✉</span><div><b data-i18n="ct.email">Email</b><span>hello@studioghm.com</span></div></div>
+          <div class="cs-item"><span class="ic">◉</span><div><b data-i18n="ct.ig">Instagram</b><span>@studioghm</span></div></div>
+          <div class="cs-item"><span class="ic">⚑</span><div><b data-i18n="ct.es">Spain</b><span data-i18n="ct.es2">Studio &amp; EU logistics</span></div></div>
+          <div class="cs-item"><span class="ic">⚑</span><div><b data-i18n="ct.pe">Peru</b><span data-i18n="ct.pe2">Sourcing &amp; manufacturing</span></div></div>
         </div>
         <form class="form" id="quoteForm" novalidate>
           <div class="hp" aria-hidden="true"><label>Leave this field empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
@@ -716,7 +721,7 @@ footer a:hover{color:var(--ochre)}
           <label class="checkline"><input type="checkbox" id="f-swatch" name="swatches"> <span data-i18n="ct.swatch">Request complimentary fabric swatches (shipping charges apply).</span></label>
           <label class="checkline"><input type="checkbox" id="f-consent" name="consent" required> <span data-i18n-html="ct.consent">I have read and accept the <a href="politica-privacidad.html" target="_blank" rel="noopener">privacy policy</a> and the processing of my data for this request. <span class="req">*</span></span></label>
           <button class="btn btn-olive" type="submit" data-i18n="ct.submit">Request a quote</button>
-          <p class="demo-note" data-i18n="form.demo">Test website, the form will be connected to the final inbox before launch.</p>
+          <p class="demo-note" data-i18n="form.demo">⚠ Test website, the form will be connected to the final inbox before launch.</p>
         </form>
       </div>
     </div>
@@ -764,7 +769,7 @@ footer a:hover{color:var(--ochre)}
 </footer>
 
 <!-- DEMO NOTICE -->
-<div class="demo-badge">Demo · Sitio de prueba, no es una web real / Not a real website</div>
+<div class="demo-badge">⚠ Demo · Sitio de prueba, no es una web real / Not a real website</div>
 
 <!-- COOKIE BANNER -->
 <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookies">
@@ -794,7 +799,7 @@ const I18N = {
   en: {
     "title":"Studio GHM | Custom Knit Apparel Manufacturing | Made in Peru, Managed from Spain (DEMO · sitio de prueba, no es una web real)",
     "meta.desc":"Studio GHM: custom knit apparel manufacturing. Your design. Your fabric. Your specifications. Made in Peru, managed from Spain, delivered to your door. Request a quote or fabric swatches.",
-    "brand.sub":"Custom Knit Apparel · Peru · Spain",
+    "brand.sub":"Custom Knit Apparel · Peru ↔ Spain",
     "nav.fabrics":"Fabrics","nav.swatches":"Swatches","nav.process":"Process","nav.faq":"FAQ","nav.cta":"Request a quote",
     "hero.eyebrow":"CUSTOM KNIT APPAREL MANUFACTURING",
     "hero.title":"Your design. <em>Your fabric.</em> Your specifications.",
@@ -883,7 +888,7 @@ const I18N = {
     "faq.q5":"Do products qualify for reduced EU duty?",
     "faq.a5":"Goods originating in Peru may qualify for preferential EU duty under the Peru–EU trade agreement, subject to applicable rules of origin and documentation. We provide the origin documentation; your customs agent confirms the final duty rate for your product code.",
     "faq.q6":"Can you make custom or private-label products?",
-    "faq.a6":"Yes, that's what we do. Your design, your fabric, your specifications. Development > prototyping > production, with samples and production kept strictly confidential.",
+    "faq.a6":"Yes, that's what we do. Your design, your fabric, your specifications. Development → prototyping → production, with samples and production kept strictly confidential.",
     "faq.q7":"Which certifications do you hold?",
     "faq.a7":"Certification cards are published in the Social Compliance &amp; Traceable Fibers section as soon as documentation is confirmed. We do not claim certification coverage that has not been documented.",
     "ct.title":"Let's make <em>your design.</em>",
@@ -903,7 +908,7 @@ const I18N = {
     "form.ok":"Thank you! Your request has been sent. We'll reply within 24–48 hours.",
     "form.err":"Something went wrong sending the form. Please try again or email us directly.",
     "form.missing":"Please complete the required fields marked with *.",
-    "form.demo":"Test website, the form will be connected to the final inbox before launch.",
+    "form.demo":"⚠ Test website, the form will be connected to the final inbox before launch.",
     "ft.blurb":"Custom knit apparel manufacturing, your design, your fabric, your specifications. Made in Peru, managed from Spain, delivered to your door.",
     "ft.c1":"Fabrics","ft.c2":"Company","ft.c3":"Spain","ft.c4":"Peru",
     "ft.l1":"Peruvian cottons","ft.l2":"Organic yarns","ft.l3":"Blends &amp; recycled","ft.l4":"Capabilities",
@@ -917,7 +922,7 @@ const I18N = {
   es: {
     "title":"Studio GHM | Fabricación de prendas de punto a medida | Hecho en Perú, gestionado desde España (DEMO · sitio de prueba, no es una web real)",
     "meta.desc":"Studio GHM: fabricación de prendas de punto a medida. Tu diseño. Tu tejido. Tus especificaciones. Hecho en Perú, gestionado desde España, entregado en tu puerta. Solicita un presupuesto o muestras de tejido.",
-    "brand.sub":"Prendas de punto a medida · Perú · España",
+    "brand.sub":"Prendas de punto a medida · Perú ↔ España",
     "nav.fabrics":"Tejidos","nav.swatches":"Muestras","nav.process":"Proceso","nav.faq":"FAQ","nav.cta":"Solicitar presupuesto",
     "hero.eyebrow":"FABRICACIÓN DE PRENDAS DE PUNTO A MEDIDA",
     "hero.title":"Tu diseño. <em>Tu tejido.</em> Tus especificaciones.",
@@ -1006,7 +1011,7 @@ const I18N = {
     "faq.q5":"¿Los productos tienen arancel UE reducido?",
     "faq.a5":"Los productos originarios de Perú pueden acogerse a un arancel UE preferencial en virtud del acuerdo comercial Perú–UE, sujeto a las normas de origen y documentación aplicables. Aportamos la documentación de origen; tu agente de aduanas confirma el arancel final para tu código de producto.",
     "faq.q6":"¿Hacen productos a medida o marca privada?",
-    "faq.a6":"Sí, es lo que hacemos. Tu diseño, tu tejido, tus especificaciones. Desarrollo > prototipo > producción, con muestras y producción estrictamente confidenciales.",
+    "faq.a6":"Sí, es lo que hacemos. Tu diseño, tu tejido, tus especificaciones. Desarrollo → prototipo → producción, con muestras y producción estrictamente confidenciales.",
     "faq.q7":"¿Qué certificaciones tienen?",
     "faq.a7":"Las tarjetas de certificación se publican en la sección Cumplimiento social y fibras trazables en cuanto se confirme la documentación. No afirmamos cobertura de certificación que no esté documentada.",
     "ct.title":"Hagamos <em>tu diseño.</em>",
@@ -1026,7 +1031,7 @@ const I18N = {
     "form.ok":"¡Gracias! Tu solicitud se ha enviado. Responderemos en 24–48 horas.",
     "form.err":"Algo ha fallado al enviar el formulario. Inténtalo de nuevo o escríbenos directamente.",
     "form.missing":"Completa los campos obligatorios marcados con *.",
-    "form.demo":"Web de prueba, el formulario se conectará al buzón definitivo antes del lanzamiento.",
+    "form.demo":"⚠ Web de prueba, el formulario se conectará al buzón definitivo antes del lanzamiento.",
     "ft.blurb":"Fabricación de prendas de punto a medida, tu diseño, tu tejido, tus especificaciones. Hecho en Perú, gestionado desde España, entregado en tu puerta.",
     "ft.c1":"Tejidos","ft.c2":"Empresa","ft.c3":"España","ft.c4":"Perú",
     "ft.l1":"Algodones peruanos","ft.l2":"Hilos orgánicos","ft.l3":"Mezclas y reciclado","ft.l4":"Capacidades",
@@ -1062,7 +1067,7 @@ function applyLang(lang){
   });
   document.querySelectorAll('[data-i18n-html]').forEach(el=>{ const k=el.getAttribute('data-i18n-html'); if(d[k]!==undefined) el.innerHTML=d[k]; });
   document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===CUR));
-  document.querySelectorAll('.marquee-track span').forEach(s=>{ s.innerHTML = d['marquee.items'].map(x=>x+' <i>·</i> ').join('')+'&nbsp;'; });
+  document.querySelectorAll('.marquee-track span').forEach(s=>{ s.innerHTML = d['marquee.items'].map(x=>x+' <i>✦</i> ').join('')+'&nbsp;'; });
   try{ localStorage.setItem('ghm-lang',CUR); }catch(e){}
 }
 function initLang(){
