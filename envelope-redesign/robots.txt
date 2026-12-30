@@ -1,4 +1,4 @@
-# robots.txt — Studio GHM
+# robots.txt - Studio GHM
 # NOTA: sustituir el dominio si finalmente se usa otro distinto de studioghm.es
 User-agent: *
 Allow: /
