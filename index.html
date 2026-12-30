@@ -92,7 +92,7 @@ section{padding:90px 0}
 
 /* production flow strip */
 .flow{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.flow-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.flow-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
 .flow-item{position:relative;overflow:hidden}
 .flow-item img{width:100%;height:300px;object-fit:cover}
 .flow-item .cap{position:absolute;left:0;right:0;bottom:0;background:rgba(38,36,35,.82);color:#F3ECDB;padding:13px 18px;font-weight:700;font-size:.92rem;letter-spacing:.04em}
@@ -195,6 +195,7 @@ section{padding:90px 0}
 .cert-card b{display:block;font-weight:700;margin-bottom:8px}
 .cert-card .c-rows{font-size:.84rem;color:var(--muted)}
 .cert-card .c-rows span{display:block;padding:4px 0}
+.cert-card .c-msg{margin-top:12px;font-size:.82rem;color:var(--rust);font-weight:700;border-top:1px solid var(--line);padding-top:10px}
 .cert-note{text-align:center;color:var(--muted);font-size:.88rem;margin-top:34px;font-weight:600}
 
 /* faq */
@@ -255,7 +256,6 @@ footer a:hover{color:var(--ochre)}
   .tp1{left:8px}
   .tp2{right:8px}
   .impact,.cat-grid{grid-template-columns:1fr 1fr}
-  .flow-grid{grid-template-columns:1fr 1fr}
   .sw-steps{grid-template-columns:1fr}
   .sus{grid-template-columns:1fr}
   .contact-card{grid-template-columns:1fr}
@@ -263,7 +263,7 @@ footer a:hover{color:var(--ochre)}
   .cert-grid{grid-template-columns:1fr}
 }
 @media(max-width:560px){
-  .impact,.f-grid,.cat-grid,.flow-grid{grid-template-columns:1fr}
+  .impact,.f-grid,.cat-grid{grid-template-columns:1fr}
   .step{grid-template-columns:64px 1fr;gap:18px}
   .step::before{left:31px}
   .step .dot{width:64px;height:64px;font-size:1rem}
@@ -308,9 +308,9 @@ footer a:hover{color:var(--ochre)}
   <section class="hero">
     <div class="wrap">
       <div>
-        <span class="eyebrow">Custom knit apparel manufacturing · Peru ↔ Spain</span>
+        <span class="eyebrow">CUSTOM KNIT APPAREL MANUFACTURING</span>
         <h1>Your design. <em>Your fabric.</em> Your specifications.</h1>
-        <p class="sub">Made in Peru. Managed from Spain. Delivered to your door. Fully customized knit tops and bottoms — from T-shirts and polos to sweatshirts, hoodies, joggers and leggings — with custom yarns, fabrics, dyeing, finishing and decoration.</p>
+        <p class="sub">Made in Peru. Managed from Spain. Delivered to your door. Fully customized knit tops and bottoms — T-shirts, polos, tanks, sweatshirts, hoodies, joggers, shorts, leggings and other knit garments — with custom yarns, fabric construction, weight, fit, color, trims and branding.</p>
         <div class="hero-ctas">
           <a class="btn btn-olive" href="#contact">Request a quote</a>
           <a class="btn btn-line" href="#swatches">Request fabric swatches</a>
@@ -348,13 +348,16 @@ footer a:hover{color:var(--ochre)}
       <div class="sec-head">
         <span class="eyebrow">Integrated production</span>
         <h2>Your Design. Our Manufacturing. <em>Delivered to Your Door.</em></h2>
-        <p class="lead" style="margin-top:14px">Studio GHM is part of a fully integrated textile and apparel manufacturing operation — with spinning, knitting, dyeing, cutting, sewing and decoration, complemented by partnerships with specialized fabric mills.</p>
+        <p class="lead" style="margin-top:14px">Studio GHM is part of a fully integrated textile and apparel manufacturing operation — with spinning, knitting, dyeing, cutting, sewing and decoration, complemented by partnerships with specialized fabric mills. Experienced design and product-development teams support customer specifications. Import/export and logistics teams coordinate orders through delivery to the customer's door.</p>
       </div>
       <div class="flow-grid">
-        <div class="flow-item"><img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=900&auto=format&fit=crop" alt="Design and product development" loading="lazy"><span class="cap"><small>01 · Design</small>Concept, specs &amp; development</span></div>
-        <div class="flow-item"><img src="https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?q=80&w=900&auto=format&fit=crop" alt="Spinning and knitting" loading="lazy"><span class="cap"><small>02 · Spinning &amp; knitting</small>Custom yarns &amp; constructions</span></div>
-        <div class="flow-item"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=900&auto=format&fit=crop" alt="Dyeing and finishing" loading="lazy"><span class="cap"><small>03 · Dyeing &amp; finishing</small>Colour, washes &amp; treatments</span></div>
-        <div class="flow-item"><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=900&auto=format&fit=crop" alt="Cut, sew and decoration" loading="lazy"><span class="cap"><small>04 · Cut, sew &amp; decorate</small>Making &amp; customization</span></div>
+        <div class="flow-item"><img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=900&auto=format&fit=crop" alt="Design" loading="lazy"><span class="cap"><small>01 · Design</small>Concept, specs &amp; development</span></div>
+        <div class="flow-item"><img src="https://images.unsplash.com/photo-1517420704952-d9f39e95b43e?q=80&w=900&auto=format&fit=crop" alt="Spinning" loading="lazy"><span class="cap"><small>02 · Spinning</small>Custom yarns &amp; blends</span></div>
+        <div class="flow-item"><img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?q=80&w=900&auto=format&fit=crop" alt="Knitting" loading="lazy"><span class="cap"><small>03 · Knitting</small>Constructions &amp; weights</span></div>
+        <div class="flow-item"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=900&auto=format&fit=crop" alt="Dyeing" loading="lazy"><span class="cap"><small>04 · Dyeing</small>Colour &amp; treatments</span></div>
+        <div class="flow-item"><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=900&auto=format&fit=crop" alt="Cutting and sewing" loading="lazy"><span class="cap"><small>05 · Cutting &amp; sewing</small>Making &amp; finishing</span></div>
+        <div class="flow-item"><img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?q=80&w=900&auto=format&fit=crop" alt="Decoration" loading="lazy"><span class="cap"><small>06 · Decoration</small>Print, embroidery &amp; more</span></div>
+        <div class="flow-item"><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=900&auto=format&fit=crop" alt="Shipment" loading="lazy"><span class="cap"><small>07 · Shipment</small>From Peru to your door</span></div>
       </div>
     </div>
   </section>
@@ -506,7 +509,7 @@ footer a:hover{color:var(--ochre)}
         <h2>Your Order: <em>From Design to Your Door.</em></h2>
       </div>
       <div class="proc">
-        <div class="step"><div class="dot">01</div><div><h3>Design &amp; <em>Product Development</em></h3><p>You share your design, concept or specifications. Our team helps you select yarn, fabric, construction, weight, color, fit and decoration.</p><span class="time">Development period</span></div></div>
+        <div class="step"><div class="dot">01</div><div><h3>Design &amp; <em>Product Development</em></h3><p>You share your design, concept or specifications. Our team helps you select yarn, fabric, construction, weight, color, fit, trims, branding and decoration.</p><span class="time">Development period</span></div></div>
         <div class="step"><div class="dot">02</div><div><h3>Product Selection <em>&amp; Pricing</em></h3><p>Once products and specifications are selected, Studio GHM provides a price quotation.</p><span class="time">Quotation on request</span></div></div>
         <div class="step"><div class="dot">03</div><div><h3>Production <em>in Peru</em></h3><p>Integrated manufacturing — knitting, dyeing, cutting, sewing, finishing and decoration — with quality gates at every stage.</p><span class="time">45–65 days</span></div></div>
         <div class="step"><div class="dot">04</div><div><h3>Delivery to <em>Your Door</em></h3><p>We coordinate export, shipping, import and final delivery to your location — from Peru to your door.</p><span class="time">25–35 days from Peru</span></div></div>
@@ -519,7 +522,7 @@ footer a:hover{color:var(--ochre)}
   <section id="partners">
     <div class="wrap sus">
       <div class="sus-visual">
-        <img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?q=80&w=1200&auto=format&fit=crop" alt="Fabric in the workshop" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?q=80&w=1200&auto=format&fit=crop" alt="Peru" loading="lazy">
         <div class="stamp">Made in Peru · Managed in Spain</div>
       </div>
       <div>
@@ -554,12 +557,14 @@ footer a:hover{color:var(--ochre)}
               <span class="c-soon">Coming soon</span>
               <b>[Factory compliance certification]</b>
               <div class="c-rows"><span>Organization: [to confirm]</span><span>Scope: [to confirm]</span><span>Validity: [to confirm]</span><span>Evidence: [on confirmation]</span></div>
+              <p class="c-msg" hidden>Evidence will be downloadable once this certification is confirmed.</p>
             </div>
             <div class="cert-card">
               <div class="c-logo">🤝</div>
               <span class="c-soon">Coming soon</span>
               <b>[Social audit / code of conduct]</b>
               <div class="c-rows"><span>Organization: [to confirm]</span><span>Scope: [to confirm]</span><span>Validity: [to confirm]</span><span>Evidence: [on confirmation]</span></div>
+              <p class="c-msg" hidden>Evidence will be downloadable once this certification is confirmed.</p>
             </div>
           </div>
         </div>
@@ -572,12 +577,14 @@ footer a:hover{color:var(--ochre)}
               <span class="c-soon">Coming soon</span>
               <b>[Organic cotton certification]</b>
               <div class="c-rows"><span>Organization: [to confirm]</span><span>Scope: [to confirm]</span><span>Validity: [to confirm]</span><span>Evidence: [on confirmation]</span></div>
+              <p class="c-msg" hidden>Evidence will be downloadable once this certification is confirmed.</p>
             </div>
             <div class="cert-card">
               <div class="c-logo">♻️</div>
               <span class="c-soon">Coming soon</span>
               <b>[Recycled material certification]</b>
               <div class="c-rows"><span>Organization: [to confirm]</span><span>Scope: [to confirm]</span><span>Validity: [to confirm]</span><span>Evidence: [on confirmation]</span></div>
+              <p class="c-msg" hidden>Evidence will be downloadable once this certification is confirmed.</p>
             </div>
           </div>
         </div>
@@ -803,6 +810,7 @@ function closeModal(){
 modalBack.onclick=closeModal;
 addEventListener('keydown',e=>{if(e.key==='Escape') closeModal();});
 document.querySelectorAll('.cat-card').forEach(c=>c.onclick=()=>openCat(c.dataset.cat));
+document.querySelectorAll('.cert-card').forEach(c=>c.onclick=()=>{const m=c.querySelector('.c-msg');if(m)m.hidden=!m.hidden;});
 </script>
 </div>
 </body>
