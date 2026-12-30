@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Studio GHM — Custom Knit Apparel Manufacturing | Made in Peru, Managed from Spain</title>
+<title>Studio GHM — Custom Knit Apparel Manufacturing | Made in Peru, Managed from Spain (DEMO · sitio de prueba, no es una web real)</title>
 <meta name="description" content="Studio GHM: custom knit apparel manufacturing. Your design. Your fabric. Your specifications. Made in Peru, managed from Spain, delivered to your door. Request a quote or fabric swatches.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23262423'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' font-weight='700' fill='%23F7F5F2' text-anchor='middle'%3EGHM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,6 +58,10 @@ header.scrolled{background:rgba(247,245,242,.94);backdrop-filter:blur(10px);box-
 .btn-olive:hover{background:var(--rust);transform:translateY(-2px)}
 .btn-line{border-color:var(--ink);background:transparent}
 .btn-line:hover{background:var(--ink);color:var(--bg)}
+
+/* demo notice */
+.demo-badge{position:fixed;right:14px;bottom:14px;z-index:70;display:flex;align-items:center;gap:8px;background:var(--rust);color:#fff;font-weight:700;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;padding:9px 16px;border:2px solid var(--ink);box-shadow:0 12px 28px rgba(38,36,35,.28)}
+.demo-badge::before{content:"⚠"}
 
 /* hero */
 .hero{padding:170px 0 90px;position:relative;overflow:hidden}
@@ -729,6 +733,9 @@ footer a:hover{color:var(--ochre)}
   <div class="modal-back" id="modalBack"></div>
   <div class="modal-card" id="modalCard"></div>
 </div>
+
+<!-- DEMO NOTICE -->
+<div class="demo-badge">Demo · Sitio de prueba — no es una web real / Not a real website</div>
 
 <script>
 const hdr=document.getElementById('hdr'),burger=document.getElementById('burger'),mmenu=document.getElementById('mmenu');
