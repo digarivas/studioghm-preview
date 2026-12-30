@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sitemap de Studio GHM.
+     NOTA: sustituir el dominio si finalmente se usa otro distinto de studioghm.es -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://studioghm.es/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://studioghm.es/fab-pima.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://studioghm.es/fab-tanguis.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://studioghm.es/fab-aspero.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://studioghm.es/fab-organic.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://studioghm.es/fab-blends.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://studioghm.es/fab-recycled.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://studioghm.es/fab-custom.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://studioghm.es/aviso-legal.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://studioghm.es/politica-privacidad.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://studioghm.es/politica-cookies.html</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+</urlset>

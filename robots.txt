@@ -1,0 +1,7 @@
+# robots.txt — Studio GHM
+# NOTA: sustituir el dominio si finalmente se usa otro distinto de studioghm.es
+User-agent: *
+Allow: /
+Disallow: /fabric-template.html
+
+Sitemap: https://studioghm.es/sitemap.xml
